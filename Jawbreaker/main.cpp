@@ -2,7 +2,7 @@
 
 int main() {
 
-	InitWindow(720, 1080, "JawBreacker");
+	InitWindow(600, 900, "JawBreacker");
 
 	SetTargetFPS(60);
 
@@ -10,8 +10,14 @@ int main() {
 	{
 		BeginDrawing();
 
-		ClearBackground(BLUE);
+		ClearBackground(GREEN);
 
 		EndDrawing();
 	}
+
+	CloseWindow();
+
+
+
+	return 0;
 }
